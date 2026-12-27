@@ -67,3 +67,9 @@
 @media(prefers-reduced-motion:reduce){.emb-depth,.emb-cover[data-pose=open] .emb-depth,.emb-product-image,.emb-product-image.is-current{transform:none!important;transition:none!important}}
 @media (min-width:701px){.emb-info{transform:translateY(calc(-1 * clamp(30px,8.5vh,80px)))}}
 @media (max-width:700px){.emb-stage h1.emb-title{top:9.8%;font-size:19vw}.emb-object{top:39%}}
+/* V4 final: the requested subtle hover without cursor-driven perspective, tilt or resizing. */
+@keyframes tavolga-calm-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:no-preference){.emb-float{animation:tavolga-calm-float 6.5s ease-in-out infinite!important}}
+.emb-depth,.emb-cover[data-pose=open] .emb-depth{transform:none;transition:none}
+.emb-product-image{transform:translateX(10px);transition:opacity .32s ease,transform .38s cubic-bezier(.22,.61,.36,1)}
+.emb-product-image.is-current{transform:none}
