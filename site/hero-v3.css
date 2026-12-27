@@ -34,3 +34,36 @@
 .emb-shadow{animation:emb-shadow-breathe 7s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.emb-shadow,.emb-float{animation:none!important}}
 @media (min-width:901px){.page[data-route=home] .emb-cover + .home-edit{padding-top:27px}}
+
+/* V4 — separated editorial composition; the product should never cover the name. */
+.emb-float,.emb-shadow{animation:none!important}
+.emb-depth,.emb-cover[data-pose=open] .emb-depth{transform:scale(var(--emb-scale,1));transition:transform .28s cubic-bezier(.22,.61,.36,1)}
+.emb-product-image{transform:translateX(10px) scale(.985);opacity:0;transition:opacity .32s ease,transform .38s cubic-bezier(.22,.61,.36,1)}
+.emb-product-image.is-current{transform:none;opacity:1}
+.emb-shadow{top:85%;left:13%;right:9%;height:5%;opacity:.55;filter:blur(12px);transform:none;scale:1;transition:opacity .3s ease}
+.emb-cover[data-pose=side] .emb-shadow{transform:scaleX(.9)}
+.emb-stage h1.emb-title{transform:none;letter-spacing:-.043em;font-weight:595;text-shadow:none}
+.emb-thread{transform:none}
+@media (min-width:701px){
+ .emb-stage h1.emb-title{top:26%;left:var(--emb-edge);right:auto;font-size:clamp(62px,9.15vw,150px);max-width:49%;line-height:1;white-space:nowrap}
+ .emb-object{left:75%;top:43%;width:min(43vw,495px);transform:translate(-50%,-50%)}
+ .emb-cloth{background:radial-gradient(ellipse at 75% 47%,rgba(122,145,100,.32),transparent 39%),linear-gradient(112deg,rgba(0,0,0,.2),transparent 45%,rgba(0,0,0,.14))}
+ .emb-thread{object-position:center;opacity:.72}
+ .emb-foot{bottom:clamp(25px,4.7vh,46px)}
+ .emb-info{max-width:48%}
+ .emb-views{width:min(33vw,340px)}
+}
+@media (min-width:701px) and (max-width:900px){
+ .emb-stage h1.emb-title{font-size:clamp(60px,8.9vw,95px);top:25%;left:var(--emb-edge)}
+ .emb-object{left:75%;top:44%;width:43vw}
+ .emb-info h2{max-width:100%}
+}
+@media(max-width:700px){
+ .emb-stage h1.emb-title{top:12%;font-size:20.8vw;left:var(--emb-edge);right:var(--emb-edge);max-width:none;line-height:1;letter-spacing:-.05em}
+ .emb-object{top:38%;left:51%;width:min(92vw,390px)}
+ .emb-shadow{top:86%;height:5%;filter:blur(9px)}
+ .emb-thread{opacity:.62}
+}
+@media(prefers-reduced-motion:reduce){.emb-depth,.emb-cover[data-pose=open] .emb-depth,.emb-product-image,.emb-product-image.is-current{transform:none!important;transition:none!important}}
+@media (min-width:701px){.emb-info{transform:translateY(calc(-1 * clamp(30px,8.5vh,80px)))}}
+@media (max-width:700px){.emb-stage h1.emb-title{top:9.8%;font-size:19vw}.emb-object{top:39%}}
