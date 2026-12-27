@@ -73,3 +73,20 @@
 .emb-depth,.emb-cover[data-pose=open] .emb-depth{transform:none;transition:none}
 .emb-product-image{transform:translateX(10px);transition:opacity .32s ease,transform .38s cubic-bezier(.22,.61,.36,1)}
 .emb-product-image.is-current{transform:none}
+
+/* V5: a visible, physically coherent hover without scaling or pointer-driven tilt. */
+.emb-cover{--emb-lift:18px;--emb-drift:5px}
+@keyframes tavolga-buoyant{
+ 0%,100%{transform:translate3d(calc(-1 * var(--emb-drift)),3px,0) rotate(-.8deg)}
+ 50%{transform:translate3d(var(--emb-drift),calc(-1 * var(--emb-lift)),0) rotate(1.15deg)}
+}
+@keyframes tavolga-contact-shadow{
+ 0%,100%{opacity:.64;translate:calc(-1 * var(--emb-drift)) 0}
+ 50%{opacity:.35;translate:var(--emb-drift) 0}
+}
+@media (prefers-reduced-motion:no-preference){
+ .emb-float{animation:tavolga-buoyant 4.8s cubic-bezier(.45,.05,.55,.95) infinite!important;transform-origin:50% 61%}
+ .emb-shadow{animation:tavolga-contact-shadow 4.8s cubic-bezier(.45,.05,.55,.95) infinite!important}
+}
+@media(max-width:700px){.emb-cover{--emb-lift:12px;--emb-drift:3px}}
+@media(prefers-reduced-motion:reduce){.emb-float,.emb-shadow{animation:none!important;transform:none!important;translate:none!important}}
