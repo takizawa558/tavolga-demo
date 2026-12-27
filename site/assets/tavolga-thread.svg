@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <title>Таволга. Рисунок нити</title>
+  <defs>
+    <path id="twine" d="M-65 660C89 550 183 604 191 694C198 781 90 796 88 738C86 681 184 692 252 755C401 893 622 882 796 891C1062 906 1120 849 1253 773C1376 702 1441 606 1499 509C1570 390 1630 378 1680 383"/>
+    <path id="shoot" d="M1191 808C1307 750 1384 680 1427 569C1451 509 1449 476 1470 432M1399 631Q1393 565 1367 524M1433 552Q1482 546 1525 504M1453 485Q1443 441 1425 420"/>
+    <g id="leaf" stroke="currentColor">
+      <path d="M0 0Q-8-26 2-51Q13-66 16-84Q31-56 24-37Q18-14 0 0Z" stroke-width="1.85"/>
+      <path d="M2-4Q16-42 16-71" stroke-width="1.35" stroke-dasharray="4.3 4.1"/>
+      <path d="M7-18l-5-10m9-1 10-10m-9-.5-5-9m9-3 6-7" opacity=".7" stroke-width="1.4"/>
+    </g>
+    <g id="blossom" stroke="currentColor" stroke-width="1.45">
+      <path d="M-2-2c-9-3-14-10-10-14 4-5 11 4 12 11 0-11 5-18 10-16 5 3 2 12-6 18 10-4 18-3 19 2 0 6-10 8-18 5 7 6 8 14 3 16-5 2-10-6-10-14-4 8-11 12-14 8-4-4 2-12 11-15Z"/>
+      <path d="m-4 1 4-3 4 3-4 3z" fill="#E0B763" stroke="none"/>
+    </g>
+  </defs>
+  <g class="thread-arc">
+    <use href="#twine" transform="translate(0 3)" stroke="#08140F" opacity=".67" stroke-width="4"/>
+    <use href="#twine" stroke="#949773" opacity=".57" stroke-width="1.8"/>
+    <use class="thread-stitches" href="#twine" stroke="#E0B763" opacity=".82" stroke-width="2.2" stroke-dasharray="8 8 4 7"/>
+    <path d="M-38 669C82 585 169 594 179 677M89 754c29 42 79 7 87-18M334 806c118 64 246 69 313 68M810 899c91 2 140-3 185-12M1477 548c38-68 75-127 125-151" stroke="#F3EBDC" opacity=".33" stroke-width="1.25" stroke-dasharray="8 5"/>
+  </g>
+  <g class="thread-spray">
+    <use href="#shoot" stroke="#9DA787" opacity=".72" stroke-width="1.5"/>
+    <use href="#shoot" stroke="#E0B763" opacity=".93" stroke-width="1.85" stroke-dasharray="6.8 7.5"/>
+    <g color="#B5BF9F" opacity=".82">
+      <use href="#leaf" transform="translate(1378 667) rotate(-63) scale(.98)"/>
+      <use href="#leaf" transform="translate(1409 604) rotate(44) scale(1.05)"/>
+      <use href="#leaf" transform="translate(1436 544) rotate(-40) scale(.65)"/>
+      <use href="#leaf" transform="translate(1460 472) rotate(33) scale(.55)"/>
+      <use href="#leaf" transform="translate(1492 530) rotate(73) scale(.47)"/>
+      <use href="#leaf" transform="translate(1381 550) rotate(-72) scale(.46)"/>
+    </g>
+    <g stroke="#CEC6A2" opacity=".85" stroke-width="1.1">
+      <path d="M1454 465q11-29 1-52m-2 17q-13-14-13-19m30 23q18-20 27-44m-18 32q14-3 26-15m-38 38q-3-26 14-50m-99 154q-16-16-22-31m6 11q-15-6-24-21m84-87q-2-16-11-25"/>
+    </g>
+    <g color="#E5CE8B" opacity=".95">
+      <use href="#blossom" transform="translate(1455 412) rotate(-11) scale(.72)"/>
+      <use href="#blossom" transform="translate(1440 410) rotate(45) scale(.37)"/>
+      <use href="#blossom" transform="translate(1498 391) rotate(33) scale(.58)"/>
+      <use href="#blossom" transform="translate(1506 407) rotate(87) scale(.40)"/>
+      <use href="#blossom" transform="translate(1482 395) rotate(17) scale(.44)"/>
+      <use href="#blossom" transform="translate(1360 518) rotate(141) scale(.54)"/>
+      <use href="#blossom" transform="translate(1342 508) rotate(151) scale(.39)"/>
+      <use href="#blossom" transform="translate(1415 396) rotate(14) scale(.45)"/>
+    </g>
+  </g>
+</svg>
